@@ -1,4 +1,4 @@
-menu:
+> menu:
   list:
     title: "Coupon List"
     rows: 1
